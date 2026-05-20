@@ -1,0 +1,36 @@
+.a{
+	position:relative;
+	color:rgb(85,83,83);
+	font-size:14px;
+	display:table;
+	width:300px;
+	padding:10px;
+	margin-left:10px;
+}
+.color
+{
+	font-size:23px;
+	width:6px;
+	
+	
+}
+
+.color:link{
+color:black;
+}
+.color:visited{
+color:black;
+}
+.color:active{
+color:black;
+}
+.color:hover
+{
+	color:#04AA6D;
+	cursor:pointer;
+	
+}
+
+ 
+ 
+

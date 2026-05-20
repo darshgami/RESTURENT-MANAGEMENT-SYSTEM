@@ -1,0 +1,20 @@
+1. Start your System.
+
+2. Install XAMPP.
+
+3. Copy code's folder into htdocs.
+
+4. Start Apache and Mysql. 
+
+5.	Mysql->click (admin)-> Import database(foodies)in phpmyadmin.
+
+6. Apache -> click (admin) -> access the website. (localhost/CODE/).
+
+7. (for Userside)-> localhost/CODE/index.php-> menu-> Register or login .(for register your self or Login with your Userame.)
+ Username : Dolly , Password :dolly123 (userside).
+
+9.  (for Admin side)-> localhost/CODE/admin/index.php->login.( Login with Admin name and password.)
+
+10. Adminname : madhuri , Password :admin.(adminside).
+
+
