@@ -5,7 +5,10 @@
 	{
 	$un = $_POST['usernm'];
 	$pn = md5($_POST['pass']);
-	$rs = mysqli_query($conn,"select * from  admin where Admin_name='".$un."' and Password='".$pn."'");
+	$stmt = $conn->prepare("SELECT * FROM admin WHERE Admin_name = ? AND Password = ?");
+	$stmt->bind_param("ss", $un, $pn);
+	$stmt->execute();
+	$rs = $stmt->get_result();
 	$cnt=mysqli_fetch_array($rs);
 	if($cnt >= 1)
 	{

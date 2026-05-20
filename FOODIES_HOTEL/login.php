@@ -7,7 +7,11 @@ session_start();
 	{
 	$un = $_POST['usernm'];
 	$pn = md5($_POST['pass']);
-	$rs = mysqli_query($conn,"select * from  user where User_name='".$un."' and Password='".$pn."'");
+	
+	$stmt = $conn->prepare("SELECT * FROM user WHERE User_name = ? AND Password = ?");
+	$stmt->bind_param("ss", $un, $pn);
+	$stmt->execute();
+	$rs = $stmt->get_result();
 	$cnt=mysqli_num_rows($rs);
 	if($cnt >= 1)
 	{

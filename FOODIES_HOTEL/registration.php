@@ -44,7 +44,9 @@ if(isset($_POST['register']))
 	}
 	else
 	{
-	$sql = mysqli_query($conn,"insert into user(First_name,Last_name,User_name,Contact,Address,Email,Password) values ('".$fn."','".$ln."','".$un."','".$cn."','".$mail."','".$add."','".$pass."')");
+	$stmt = $conn->prepare("INSERT INTO user(First_name,Last_name,User_name,Contact,Address,Email,Password) VALUES (?, ?, ?, ?, ?, ?, ?)");
+	$stmt->bind_param("sssssss", $fn, $ln, $un, $cn, $add, $mail, $pass);
+	$stmt->execute();
 	?><script>
 		alert("Register successful");
 		window.location.replace('login.php');
